@@ -136,7 +136,7 @@ function page() {
       <button class="secondary" onclick="callApi('/refresh')">续签</button>
       <button class="secondary" onclick="callApi('/resource/profile')">用户</button>
       <button class="secondary" onclick="callApi('/resource/points?p=1&size=20')">积分</button>
-      <button class="secondary" onclick="callApi('/resource/articles?p=1&size=20')">发帖</button>
+      <button class="secondary" onclick="callApi('/resource/articles?p=1&size=20')">帖子</button>
       <a class="ghost" href="/clear">清空</a>
     </div>
   </section>
